@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de BARBER Maxime, développeur informatique : projets, compétences, expériences et formations.">
   <title>Portfolio - BARBER Maxime</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <nav>
+  <nav aria-label="Navigation principale">
     <div class="logo">BARBER Maxime</div>
     <div>
       <a href="#home">Accueil</a>
@@ -82,16 +83,41 @@
     <h2>Projets</h2>
     <h3>Projets terminés</h3>
     <div class="projects-grid">
-        <div class="project-card">
-          <h3>Tableau de suivi des recherches</h3>
-          <p>En tant que développeur, je ne me suis pas contenté d'un tableur pour suivre mes candidatures. Cette application permet de retrouver toutes les candidatures avec un suivi simple.</p>
-          <p>Technologies: .Net C# 10 (MAUI), Entity Framework, xUnit</p>
-          <button class="project-btn" data-modal="modal-projet-7">
-            Voir le projet
-          </button>
-        </div>
+      <div class="project-card">
+        <h3>Tableau de suivi des recherches</h3>
+        <p>En tant que développeur, je ne me suis pas contenté d'un tableur pour suivre mes candidatures. Cette application permet de retrouver toutes les candidatures avec un suivi simple.</p>
+        <p>Technologies: .Net C# 10 (MAUI), Entity Framework, xUnit</p>
+        <button class="project-btn" data-modal="modal-projet-7">
+          Voir le projet
+        </button>
+      </div>
+      <div class="project-card">
+        <h3>Forza Tune Lap</h3>
+        <p>Cette application va permettre de stocker tous les réglages de ses voitures (pas de limite de quantité) ainsi que tous les chronos pour chaque circuit et pour chaque réglage. Il y a aussi une partie classement pour pouvoir comparer chaque voiture selon un critère donné.</p>
+        <p>Technologies: .Net C# 10 (MAUI), Entity Framework, xUnit</p>
+        <button class="project-btn" data-modal="modal-projet-3">
+          Voir le projet
+        </button>
+      </div>
+      <div class="project-card">
+        <h3>Ça Sent le Soufre</h3>
+        <p>Ça Sent le Soufre est un jeu vidéo qui reprend le jeu de cartes trois-trois jouable jusqu'à 5 joueurs où chaque joueur dispose de 3 cartes cachés et 3 cartes à découvert devant lui, ainsi que 3 cartes dans les mains. Le premier joueur qui n'a plus de carte a gagné.</p>
+        <p>Technologies: Unity 6, tests unitaires</p>
+        <button class="project-btn" data-modal="modal-projet-10">
+          Voir le projet
+        </button>
+      </div>
+      <div class="project-card">
+        <h3>Splatia</h3>
+        <p>Prendre des photos depuis son smartphone d'un objet, d'une pièce, d'un lieu, et de transformer ces photos en un modèle 3D visible depuis une application PC, ce sera possible grâce à Splatia utilisant la méthode du Gaussian-Splatting.</p>
+        <p>Technologies: Node.js, Electron, Three.js, React Native, Python, SQLite, tests unitaires</p>
+        <button class="project-btn" data-modal="modal-projet-2">
+          Voir le projet
+        </button>
+      </div>
+    </div>
     <dialog id="modal-projet-7" class="project-modal">
-      <button class="close-modal">&times;</button>
+      <button class="close-modal" aria-label="Fermer">&times;</button>
       <h2>Tableau de suivi des recherches</h2>
       <p>Lorsqu'on cherche du travail, toutes personnes que vous allez rencontrer pour vous aider dans votre recherche vont vous dire de faire un tableau de suivi (avec Excel). En tant que développeur, j'ai préféré faire ma propre application d'une part pour continuer à m'exercer en programmation, et d'autre part pour me former et avoir ma première expérience en vibe coding. Mon application ne résume pas uniquement la liste des offres auxquelles on a candidaté, on peut aussi filtrer et trier cette recherche pour mieux s'y retrouver. On peut aussi retrouver facilement la liste des entreprises dans une page dédiée, ainsi que les statistiques sur la base des candidatures effectuées.</p>
       <p>Cette application a été réalisé en vibe coding avec Claude.</p>
@@ -108,7 +134,7 @@
         <li>Github Desktop</li>
         <li>Claude IA</li>
       </ul>
-      <h3>Comptaibilité</h3>
+      <h3>Compatibilité</h3>
       <ul>
         <li>Windows</li>
         <li>MacOS (non testé)</li>
@@ -117,142 +143,110 @@
       <p><a href="https://github.com/Makushimu14/SuiviCandidatures">Version 1.0.4</a> disponible gratuitement dans la section Releases</p>
       <h3>Galerie photos</h3>
       <div class="project-images project-images-ecran">
-      <img src="photos/SuiviCandidatures/accueil.png" alt="Page acceuil">
-      <img src="photos/SuiviCandidatures/liste_candidatures.png" alt="Page liste des candidatures">
-      <img src="photos/SuiviCandidatures/detail_candidature.png" alt="Page détails d'une candidature">
-      <img src="photos/SuiviCandidatures/liste_entreprises.png" alt="Page liste des entreprises">
-      <img src="photos/SuiviCandidatures/detail_entreprise.png" alt="Page détail d'une entreprise">
-      <img src="photos/SuiviCandidatures/statistiques.png" alt="Page statistiques">
-      <img src="photos/SuiviCandidatures/parametres.png" alt="Page paramètres">
+        <img src="photos/SuiviCandidatures/accueil.png" alt="Page accueil">
+        <img src="photos/SuiviCandidatures/liste_candidatures.png" alt="Page liste des candidatures">
+        <img src="photos/SuiviCandidatures/detail_candidature.png" alt="Page détails d'une candidature">
+        <img src="photos/SuiviCandidatures/liste_entreprises.png" alt="Page liste des entreprises">
+        <img src="photos/SuiviCandidatures/detail_entreprise.png" alt="Page détail d'une entreprise">
+        <img src="photos/SuiviCandidatures/statistiques.png" alt="Page statistiques">
+        <img src="photos/SuiviCandidatures/parametres.png" alt="Page paramètres">
       </div>
     </dialog>
-
-    <div class="project-card">
-        <h3>Forza Tune Lap</h3>
-        <p>Cette application va permettre de stocker tous les réglages de ses voitures (pas de limite de quantité) ainsi que tous les chronos pour chaque circuit et pour chaque réglage. Il y a aussi une partie classement pour pouvoir comparer chaque voiture selon un critère donné.</p>
-        <p>Technologies: .Net C# 10 (MAUI), Entity Framework, xUnit</p>
-        <button class="project-btn" data-modal="modal-projet-3">
-          Voir le projet
-        </button>
-      </div>
-    </div>
-      <dialog id="modal-projet-3" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Forza Tune Lap</h2>
-        <p>Cette application a plusieurs objectifs. Le premier est de permettre aux joueurs du jeu Forza Motorsport d'y ajouter tous ses réglages (ce qui n'est pas possible dans le jeu lui-même: la limite de sauvegarde du nombre de réglages est inférieure au nombre de voitures présentes). Ainsi, chaque joueur va pouvoir y ajouter pleins de réglages, y compris pour un même modèle (course, drift, drag, ...). L'application dispose aussi d'une partie circuit pour pouvoir sauvegarder chaque chrono de chaque réglage et ainsi pour établir un classement selon le critère choisi.</p>
-        <p>Cette application a été réalisé en vibe coding avec Claude.</p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net 10 (MAUI)</li>
-          <li>SQL (SQLite avec Entity Framework)</li>
-          <li>xUnit (pour les tests unitaires)</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
+    <dialog id="modal-projet-3" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Forza Tune Lap</h2>
+      <p>Cette application a plusieurs objectifs. Le premier est de permettre aux joueurs du jeu Forza Motorsport d'y ajouter tous ses réglages (ce qui n'est pas possible dans le jeu lui-même: la limite de sauvegarde du nombre de réglages est inférieure au nombre de voitures présentes). Ainsi, chaque joueur va pouvoir y ajouter pleins de réglages, y compris pour un même modèle (course, drift, drag, ...). L'application dispose aussi d'une partie circuit pour pouvoir sauvegarder chaque chrono de chaque réglage et ainsi pour établir un classement selon le critère choisi.</p>
+      <p>Cette application a été réalisé en vibe coding avec Claude.</p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net 10 (MAUI)</li>
+        <li>SQL (SQLite avec Entity Framework)</li>
+        <li>xUnit (pour les tests unitaires)</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
         <li>Visual Studio 2026</li>
         <li>SQLite Database Browser</li>
         <li>Github Desktop</li>
         <li>Claude IA</li>
-        </ul>
-        <h3>Comptaibilité</h3>
+      </ul>
+      <h3>Compatibilité</h3>
       <ul>
         <li>Windows</li>
         <li>Android</li>
         <li>MacOS (non testé)</li>
         <li>IOS (non testé)</li>
       </ul>
-        <h3>Statut</h3>
-        <p><a href="https://github.com/Makushimu14/ForzaTuneLap">Version 1.0.0</a> disponible gratuitement dans la section Releases</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-      </dialog>
-
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>Ça Sent le Soufre</h3>
-        <p>Ça Sent le Soufre est un jeu vidéo qui reprend le jeu de cartes trois-trois jouable jusqu'à 5 joueurs où chaque joueur dispose de 3 cartes cachés et 3 cartes à découvert devant lui, ainsi que 3 cartes dans les mains. Le premier joueur qui n'a plus de carte a gagné.</p>
-        <p>Technologies: Unity 6, tests unitaires</p>
-        <button class="project-btn" data-modal="modal-projet-10">
-          Voir le projet
-        </button>
-      </div> 
-
+      <h3>Statut</h3>
+      <p><a href="https://github.com/Makushimu14/ForzaTuneLap">Version 1.0.0</a> disponible gratuitement dans la section Releases</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
     <dialog id="modal-projet-10" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Ça Sent Le Soufre</h2>
-        <p>Ça Sent le Soufre est un jeu vidéo qui reprend le jeu de cartes trois-trois jouable jusqu'à 5 joueurs où chaque joueur dispose de 3 cartes cachés et 3 cartes à découvert devant lui, ainsi que 3 cartes dans les mains. Le premier joueur qui n'a plus de carte a gagné. Il faut d'abord se débarrasser de ses cartes dans les mains, puis les cartes visibles devant soi et enfin, celles retournées. Les règles sont assez proches de celles de jeu de carte Le Président. Les cartes vont de 3 (la plus faible) à 10, valet, dame, roi, as, 2 (la plus forte). Contrairement au président, si un joueur pose 2 cartes, le suivant peut en poser le nombre qu'il veut, et si 2 joueurs posent la même carte, le joueur suivant n'est pas obligé de poser la même. Le trois-trois dispose aussi de cartes "à pouvoir". Le joueur choisi dans les paramètres quel(s) pouvoir(s) il ajoute aux parties.</p>
-        <p>Pour pimenter le jeu, j'ai ajouté un mode démon. Le nombre de joueurs est augmenté à 10. De plus, lorsqu'un joueur fini premier, il se voit retirer une carte masquée et affichée devant lui (il reste au minimum 1 carte masquée et 1 carte retournée) et le joueur qui a perdu se voit avec une carte masquée et une carte affichée en plus (pas de limite !). Le nombre de paquet de 52 cartes utilisés dépend du nombre de cartes nécessaires pour chaque joueur.</p>
-        <p>Ce jeu a été réalisé en vibe coding avec Claude.</p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Jeu de cartes trois-trois</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Unity 6) avec tests unitaires</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2026</li>
-          <li>Unity</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p><a href="https://github.com/Makushimu14/CaSentLeSoufre">Version 1.1</a> disponible gratuitement dans la section Releases</p>
-        <h3>Galerie photos</h3>
-        <div class="project-images project-images-ecran">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Ça Sent Le Soufre</h2>
+      <p>Ça Sent le Soufre est un jeu vidéo qui reprend le jeu de cartes trois-trois jouable jusqu'à 5 joueurs où chaque joueur dispose de 3 cartes cachés et 3 cartes à découvert devant lui, ainsi que 3 cartes dans les mains. Le premier joueur qui n'a plus de carte a gagné. Il faut d'abord se débarrasser de ses cartes dans les mains, puis les cartes visibles devant soi et enfin, celles retournées. Les règles sont assez proches de celles de jeu de carte Le Président. Les cartes vont de 3 (la plus faible) à 10, valet, dame, roi, as, 2 (la plus forte). Contrairement au président, si un joueur pose 2 cartes, le suivant peut en poser le nombre qu'il veut, et si 2 joueurs posent la même carte, le joueur suivant n'est pas obligé de poser la même. Le trois-trois dispose aussi de cartes "à pouvoir". Le joueur choisi dans les paramètres quel(s) pouvoir(s) il ajoute aux parties.</p>
+      <p>Pour pimenter le jeu, j'ai ajouté un mode démon. Le nombre de joueurs est augmenté à 10. De plus, lorsqu'un joueur fini premier, il se voit retirer une carte masquée et affichée devant lui (il reste au minimum 1 carte masquée et 1 carte retournée) et le joueur qui a perdu se voit avec une carte masquée et une carte affichée en plus (pas de limite !). Le nombre de paquet de 52 cartes utilisés dépend du nombre de cartes nécessaires pour chaque joueur.</p>
+      <p>Ce jeu a été réalisé en vibe coding avec Claude.</p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Jeu de cartes trois-trois</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Unity 6) avec tests unitaires</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2026</li>
+        <li>Unity</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p><a href="https://github.com/Makushimu14/CaSentLeSoufre">Version 1.1</a> disponible gratuitement dans la section Releases</p>
+      <h3>Galerie photos</h3>
+      <div class="project-images project-images-ecran">
         <img src="photos/CaSentLeSoufre/menu_principal.png" alt="Menu principal">
         <img src="photos/CaSentLeSoufre/partie.png" alt="Scène de jeu">
         <img src="photos/CaSentLeSoufre/liste_pouvoirs.png" alt="Liste des pouvoirs">
       </div>
     </dialog>
-
-      <div class="project-card">
-        <h3>Splatia</h3>
-        <p>Prendre des photos depuis son smartphone d'un objet, d'une pièce, d'un lieu, et de transformer ces photos en un modèle 3D visible depuis une application PC, ce sera possible grâce à Splatia utilisant la méthode du Gaussian-Splatting.</p>
-        <p>Technologies: Node.js, Electron, Three.js, React Native, Python, SQLite, tests unitaires</p>
-        <button class="project-btn" data-modal="modal-projet-2">
-          Voir le projet
-        </button>
-      </div>
-    </div>
     <dialog id="modal-projet-2" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Splatia</h2>
-        <p>En troisième année de BUT informatique, j'ai pris connaissance de la méthode du Gaussian-Splatting, une méthode qui permet de générer un modèle 3D à partir de photos. Actuellement pour lancer la génération, il faut mettre les photos dans un dossier sur son ordinateur et lancer la commande dans un terminal avec le chemin d'accès des photos ce qui n'est pas très familier pour le grand public. De plus, il est de plus en plus naturel de prendre des photos directement depuis son smartphone sans pour autant les ajouter sur son ordinateur. C'est pourquoi je veux mettre au point une solution accessible à tous pour pouvoir utiliser cette méthode. Le projet se divise en 3 grandes parties. La première est une application mobile Splatia mobile (android / IOS) où l'utilisateur va pouvoir créer ses projets et y ajouter toutes les photos prises avec son smartphone. La deuxième partie est un serveur Splatia Cloud qui va s'occuper de générer le modèle 3D une fois qu'il a reçu les informations du projet avec les photos depuis Splatia mobile. Enfin, lorsque la génération est terminée, le résultat pourra être visible à l'aide d'une application PC Splatia Studio. Splatia mobile et studio sont disponible en français et en anglais (paramétré automatiquement selon la langue de l'appareil).</p>
-        <p>Cette application est développée en vibe coding avec Claude.</p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>TypeScript: Node.js, React Native, Electron, Three.js avec des tests unitaires</li>
-          <li>Python</li>
-          <li>SQL (SQLite)</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio Code</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p><a href="https://github.com/Makushimu14/Splatia">Version 1.1.0</a> disponible gratuitement dans la section Releases</p>
-        <h3>Galerie photos</h3>
-        <div class="project-images project-images-smartphone">
-          <img src="photos/Splatia/mobile-reglages.jpg" alt="Splatia mobile - Réglages" loading="lazy">
-          <img src="photos/Splatia/mobile-liste_projets.jpg" alt="Splatia mobile - Liste des projets" loading="lazy">
-          <img src="photos/Splatia/mobile-details_projet.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
-          <img src="photos/Splatia/mobile-details_projet2.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
-        </div>
-        <div class="project-images project-images-ecran">
-          <img src="photos/Splatia/studio-reglages.png" alt="Splatia studio - Réglages">
-          <img src="photos/Splatia/studio-liste_projets.png" alt="Splatia studio - Liste des projets">
-          <img src="photos/Splatia/studio-modele_3D.png" alt="Splatia studio - Visualisation d'un modèle 3D">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Splatia</h2>
+      <p>En troisième année de BUT informatique, j'ai pris connaissance de la méthode du Gaussian-Splatting, une méthode qui permet de générer un modèle 3D à partir de photos. Actuellement pour lancer la génération, il faut mettre les photos dans un dossier sur son ordinateur et lancer la commande dans un terminal avec le chemin d'accès des photos ce qui n'est pas très familier pour le grand public. De plus, il est de plus en plus naturel de prendre des photos directement depuis son smartphone sans pour autant les ajouter sur son ordinateur. C'est pourquoi je veux mettre au point une solution accessible à tous pour pouvoir utiliser cette méthode. Le projet se divise en 3 grandes parties. La première est une application mobile Splatia mobile (android / IOS) où l'utilisateur va pouvoir créer ses projets et y ajouter toutes les photos prises avec son smartphone. La deuxième partie est un serveur Splatia Cloud qui va s'occuper de générer le modèle 3D une fois qu'il a reçu les informations du projet avec les photos depuis Splatia mobile. Enfin, lorsque la génération est terminée, le résultat pourra être visible à l'aide d'une application PC Splatia Studio. Splatia mobile et studio sont disponible en français et en anglais (paramétré automatiquement selon la langue de l'appareil).</p>
+      <p>Cette application est développée en vibe coding avec Claude.</p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>TypeScript: Node.js, React Native, Electron, Three.js avec des tests unitaires</li>
+        <li>Python</li>
+        <li>SQL (SQLite)</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p><a href="https://github.com/Makushimu14/Splatia">Version 1.1.0</a> disponible gratuitement dans la section Releases</p>
+      <h3>Galerie photos</h3>
+      <div class="project-images project-images-smartphone">
+        <img src="photos/Splatia/mobile-reglages.jpg" alt="Splatia mobile - Réglages" loading="lazy">
+        <img src="photos/Splatia/mobile-liste_projets.jpg" alt="Splatia mobile - Liste des projets" loading="lazy">
+        <img src="photos/Splatia/mobile-details_projet.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
+        <img src="photos/Splatia/mobile-details_projet2.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
+      </div>
+      <div class="project-images project-images-ecran">
+        <img src="photos/Splatia/studio-reglages.png" alt="Splatia studio - Réglages">
+        <img src="photos/Splatia/studio-liste_projets.png" alt="Splatia studio - Liste des projets">
+        <img src="photos/Splatia/studio-modele_3D.png" alt="Splatia studio - Visualisation d'un modèle 3D">
       </div>
     </dialog>
-
     <h3>Applications</h3>
     <div class="projects-grid">
       <div class="project-card">
@@ -263,39 +257,6 @@
           Voir le projet
         </button>
       </div>
-
-      <dialog id="modal-projet-1" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Logiciel de gestion pour tous</h2>
-        <p>Le but de ce projet est que chaque entreprise est son logiciel de gestion parfaitement adapté à ses besoins (ERP, WMS, CRM, ...), son fonctionnement, tout en restant abordable. Ce logiciel est capable de s'adapter à tout type d'entreprises, qu'elle soit dans l'alimentaire, le bâtiment, l'automobile, ..., que ce soit la petite entreprise ou le grand groupe international. Ce logiciel sera disponible à la fois sur Windows, Linux, MACOS, web et android / IOS pour une utilisation sur tablette.</br>
-          Comme ce projet a une grande probabilité d'être commercialisé une fois terminé, je ne peux pas en détailler davantage sur son fonctionnement pour garantir son rôle.
-        </p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Blazor, ASP.Net)</li>
-          <li>SQL (SQLite avec Entity Framework)</li>
-          <li>NoSQL (MongoDB)</li>
-          <li>xUnit (pour les tests unitaires)</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2022</li>
-          <li>Visual Studio Code</li>
-          <li>SQLite Database Browser</li>
-          <li>MongoDB Compass</li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-          <li>Figma</li>
-          <li>Proxmox</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Cahier des charges</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-    </div>
-
-    <div class="projects-grid">
       <div class="project-card">
         <h3>Meet people</h3>
         <p>Cette application permet de faire des nouvelles rencontres que ce soit dans un but amical et / ou amoureux avec un algorithme répondant au mieux aux demandes de chacun.</p>
@@ -304,35 +265,7 @@
           Voir le projet
         </button>
       </div>
-
-      <dialog id="modal-projet-4" class="project-modal">
-          <button class="close-modal">&times;</button>
-          <h2>Meet People</h2>
-          <p>Voyant l'algorithme des réseaux sociaux existants ne pas être adaptés pour répondre au mieux la demande des utilisateurs, j'ai décidé de faire ma propre application pour rencontrer des nouvelles personnes. Ici, l'algorithme n'est pas fait pour que l'utilisateur reste le plus longtemps possible sur l'application, mais de répondre au mieux les demandes de chacun. C'est pour cela que l'application est divisée en 2 parties: une partie rencontre amicale et une partie rencontre amoureuse. Pour chacune des parties, l'utilisateur peut renseigner ses critères obligatoires et secondaires qu'il veut retrouver ou à l'inverse, ne pas retrouver afin d'obtenir en suggestion uniquement des profils qui l'intéresse. Cette méthode ne peut fonctionner uniquement si les utilisateurs jouent le jeu et rentrent de façon honnête leur description. Comme il est possible de ne pas vouloir exposer certains critères de soi, il est possible de choisir pour chaque critère s'il est visible ou non. Dans le cas non visible, seul l'algorithme le prendra en compte pour respecter les critères de recherches des autres utilisateurs.
-          </p>
-          <h3>Technologies</h3>
-          <ul>
-            <li>.Net (MAUI, ASP .Net)</li>
-            <li>SQL (SQLite)</li>
-            <li>NoSQL (MongoDB)</li>
-          </ul>
-          <h3>Logiciels</h3>
-          <ul>
-            <li>Visual Studio 2022</li>
-            <li>Visual Studio Code</li>
-            <li>SQLite Database Browser</li>
-            <li>MongoDB Compass</li>
-            <li>Github Desktop</li>
-            <li>Draw io</li>
-            <li>Figma</li>
-          </ul>
-          <h3>Statut</h3>
-          <p>Développement</p>
-          <h3>Galerie photos</h3>
-          <p>À venir.</p>
-      </dialog>
-
-        <div class="project-card">
+      <div class="project-card">
         <h3>TruckBridge</h3>
         <p>TruckBridge automatise la transformation du contenu du jeu American Truck Simulator en un mod utilisable pour le jeu Euro Truck Simulator 2 et inversement.</p>
         <p>Technologies: Rust, tests unitaires</p>
@@ -340,31 +273,6 @@
           Voir le projet
         </button>
       </div>
-    </div>
-
-      <dialog id="modal-projet-5" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>TruckBridge</h2>
-        <p>SCS Software, studio tchèque de jeux vidéo a 2 produits fars: Euro Truck Simulator 2 et American Truck Simulator. Ce sont 2 jeux de simulation de conduite de camions (et désormais aussi de voitures et bus de tourisme), l'un se passant en Europe et l'autre en Amérique du Nord. Ces 2 jeux ont des points de similitudes: mêmes menus, même moteur de jeux, une archive de presque 10Go comportant des modèles 3D utilisée par les 2 jeux. Un autre point fort de ces jeux est la possibilité de créer ses propres mods (map, camion, ...). Sur le papier, on peut donc penser qu'on peut importer un jeu dans l'autre sous forme de mods. En pratique, la tâche est malheureusement plus complexe, mais pas impossible. Reprendre le contenu d'un jeu tel quel et le mettre sous forme de mod dans l'autre causerait à la fois des doublons de contenus, mais aussi des petits bugs visuels (comme avoir un porte-conteneur flottant au dessus d'un entreprot). Quand on compare le contenu des 2 jeux, on s'aperçoit qu'on retrouve du contenu portant le même nom, mais avec un chemin d'accès différent (= duplication de contenu), et du contenu différent portant le même nom stocké au même endroit (le contenu ajouté en mod va écraser l'autre contenu). Pour rendre compatible les 2 jeux, il faut donc corriger tous ces problèmes, ce qui est extrêmement long (il y a plus d'un million de fichier venant d'American Truck Simulator à ajouter dans Euro Truck Simulator 2). Le but de ce projet est donc de créer une application pour automatiser ce processus. L'application va fusionner les fichiers textes en évitant les doublons et les pertes de données, détecter les contenus doublons, et modifier le nom des contenus qui diffèrent d'un jeu à l'autre.</p>
-        <p>Ce projet a permis de trouver un bug dans le rendu des panneaux. Au bout d'une certaine distance de l'origine, les panneaux finissent par avoir leurs textes qui passent à travers le panneau et deviennent invisibles selon la position exacte du panneau (un problème d'arrondi sur la position du texte en serait à l'origine).</p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>Rust avec tests unitaires</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio Code</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Correction des bug</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-      </dialog>
-
-    <div class="projects-grid">
       <div class="project-card">
         <h3>Générateur de map</h3>
         <p>Cette application génère un map réaliste compatible pour le jeu Euro Truck Simulator 2 avec un climat donné.</p>
@@ -373,28 +281,6 @@
           Voir le projet
         </button>
       </div>
-
-      <dialog id="modal-projet-6" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Générateur de map</h2>
-        <p>Comme énoncé dans le projet précédent (Fusionner 2 jeux vidéo), SCS Software rend possible la création de mods sur leurs jeux, et notamment la création de nouvelles maps. C'est dans quoi je me suis lancé depuis quelques années (voir projet Mapping). Je me suis vite rendu compte que créer une map est quelque chose de très long à faire quand on est seul et qu'on a d'autres activités à côté. C'est pourquoi j'ai eu l'idée de créer une IA qui serait capable d'effectuer ce travail de mapping à ma place en respectant certains critères (style de routes d'un pays, climat, paysages).
-        </p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>Python avec tests unitaires</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio Code</li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Cahier des charges</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-      </dialog>
-      
       <div class="project-card">
         <h3>Univers viewer</h3>
         <p>Cette application permet de se déplacer dans l'espace (possibilité en casque VR) à travers tout l'univers pour voir les différents objets qui le composent.</p>
@@ -404,33 +290,127 @@
         </button>
       </div>
     </div>
-
-    <dialog id="modal-projet-8" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Univers viewer</h2>
-        <p>Ayant un grand intérêt pour l'espace, j'ai été déçu d'apprendre qu'actuellement, il n'existe pas de simulateur complet permettant de se déplacer à travers l'univers connu pour en découvrir tous les éléments qui le compose. Je fais donc ce projet pour rendre ceci possible. L'utilisateur ne pourra pas uniquement se déplacement dans le système solaire, mais se déplacer à travers tous l'univers connu. Idéalement, le projet sera compatible avec l'utilisation d'un casque de réalité virtuelle.
-        </p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Unity)</li>
-          <li>NoSQL (MongoDB)</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2022</li>
-          <li>Visual Studio Code</li>
-          <li>Unity</li>
-          <li>MongoDB Compass </li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-          <li>Figma</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Cahier des charges</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
+    <dialog id="modal-projet-1" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Logiciel de gestion pour tous</h2>
+      <p>Le but de ce projet est que chaque entreprise est son logiciel de gestion parfaitement adapté à ses besoins (ERP, WMS, CRM, ...), son fonctionnement, tout en restant abordable. Ce logiciel est capable de s'adapter à tout type d'entreprises, qu'elle soit dans l'alimentaire, le bâtiment, l'automobile, ..., que ce soit la petite entreprise ou le grand groupe international. Ce logiciel sera disponible à la fois sur Windows, Linux, MACOS, web et android / IOS pour une utilisation sur tablette.<br>
+        Comme ce projet a une grande probabilité d'être commercialisé une fois terminé, je ne peux pas en détailler davantage sur son fonctionnement pour garantir son rôle.
+      </p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Blazor, ASP.Net)</li>
+        <li>SQL (SQLite avec Entity Framework)</li>
+        <li>NoSQL (MongoDB)</li>
+        <li>xUnit (pour les tests unitaires)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>SQLite Database Browser</li>
+        <li>MongoDB Compass</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+        <li>Proxmox</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Cahier des charges</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
     </dialog>
-
+    <dialog id="modal-projet-4" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Meet People</h2>
+      <p>Voyant l'algorithme des réseaux sociaux existants ne pas être adaptés pour répondre au mieux la demande des utilisateurs, j'ai décidé de faire ma propre application pour rencontrer des nouvelles personnes. Ici, l'algorithme n'est pas fait pour que l'utilisateur reste le plus longtemps possible sur l'application, mais de répondre au mieux les demandes de chacun. C'est pour cela que l'application est divisée en 2 parties: une partie rencontre amicale et une partie rencontre amoureuse. Pour chacune des parties, l'utilisateur peut renseigner ses critères obligatoires et secondaires qu'il veut retrouver ou à l'inverse, ne pas retrouver afin d'obtenir en suggestion uniquement des profils qui l'intéresse. Cette méthode ne peut fonctionner uniquement si les utilisateurs jouent le jeu et rentrent de façon honnête leur description. Comme il est possible de ne pas vouloir exposer certains critères de soi, il est possible de choisir pour chaque critère s'il est visible ou non. Dans le cas non visible, seul l'algorithme le prendra en compte pour respecter les critères de recherches des autres utilisateurs.
+      </p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (MAUI, ASP .Net)</li>
+        <li>SQL (SQLite)</li>
+        <li>NoSQL (MongoDB)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>SQLite Database Browser</li>
+        <li>MongoDB Compass</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-5" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>TruckBridge</h2>
+      <p>SCS Software, studio tchèque de jeux vidéo a 2 produits fars: Euro Truck Simulator 2 et American Truck Simulator. Ce sont 2 jeux de simulation de conduite de camions (et désormais aussi de voitures et bus de tourisme), l'un se passant en Europe et l'autre en Amérique du Nord. Ces 2 jeux ont des points de similitudes: mêmes menus, même moteur de jeux, une archive de presque 10Go comportant des modèles 3D utilisée par les 2 jeux. Un autre point fort de ces jeux est la possibilité de créer ses propres mods (map, camion, ...). Sur le papier, on peut donc penser qu'on peut importer un jeu dans l'autre sous forme de mods. En pratique, la tâche est malheureusement plus complexe, mais pas impossible. Reprendre le contenu d'un jeu tel quel et le mettre sous forme de mod dans l'autre causerait à la fois des doublons de contenus, mais aussi des petits bugs visuels (comme avoir un porte-conteneur flottant au dessus d'un entreprot). Quand on compare le contenu des 2 jeux, on s'aperçoit qu'on retrouve du contenu portant le même nom, mais avec un chemin d'accès différent (= duplication de contenu), et du contenu différent portant le même nom stocké au même endroit (le contenu ajouté en mod va écraser l'autre contenu). Pour rendre compatible les 2 jeux, il faut donc corriger tous ces problèmes, ce qui est extrêmement long (il y a plus d'un million de fichier venant d'American Truck Simulator à ajouter dans Euro Truck Simulator 2). Le but de ce projet est donc de créer une application pour automatiser ce processus. L'application va fusionner les fichiers textes en évitant les doublons et les pertes de données, détecter les contenus doublons, et modifier le nom des contenus qui diffèrent d'un jeu à l'autre.</p>
+      <p>Ce projet a permis de trouver un bug dans le rendu des panneaux. Au bout d'une certaine distance de l'origine, les panneaux finissent par avoir leurs textes qui passent à travers le panneau et deviennent invisibles selon la position exacte du panneau (un problème d'arrondi sur la position du texte en serait à l'origine).</p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>Rust avec tests unitaires</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Correction des bug</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-6" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Générateur de map</h2>
+      <p>Comme énoncé dans le projet précédent (Fusionner 2 jeux vidéo), SCS Software rend possible la création de mods sur leurs jeux, et notamment la création de nouvelles maps. C'est dans quoi je me suis lancé depuis quelques années (voir projet Mapping). Je me suis vite rendu compte que créer une map est quelque chose de très long à faire quand on est seul et qu'on a d'autres activités à côté. C'est pourquoi j'ai eu l'idée de créer une IA qui serait capable d'effectuer ce travail de mapping à ma place en respectant certains critères (style de routes d'un pays, climat, paysages).
+      </p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>Python avec tests unitaires</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Cahier des charges</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-8" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Univers viewer</h2>
+      <p>Ayant un grand intérêt pour l'espace, j'ai été déçu d'apprendre qu'actuellement, il n'existe pas de simulateur complet permettant de se déplacer à travers l'univers connu pour en découvrir tous les éléments qui le compose. Je fais donc ce projet pour rendre ceci possible. L'utilisateur ne pourra pas uniquement se déplacement dans le système solaire, mais se déplacer à travers tous l'univers connu. Idéalement, le projet sera compatible avec l'utilisation d'un casque de réalité virtuelle.
+      </p>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Unity)</li>
+        <li>NoSQL (MongoDB)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>Unity</li>
+        <li>MongoDB Compass </li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Cahier des charges</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
     <h3>Jeux vidéo</h3>
     <div class="projects-grid">
       <div class="project-card">
@@ -441,38 +421,6 @@
           Voir le projet
         </button>
       </div>
-      <dialog id="modal-projet-9" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Tactic Sub Wars</h2>
-        <p>À travers ce jeu, vous allez embarquer dans une équipe et piloter un sous-marin pour essayer de survivre et couler la flotte ennemie. Gagner des points vous fait augmenter de niveaux et permet de débloquer des nouveaux sous-marins (il y en a près de 300 !). Chaque victoire vous fait débloquer un membre d'équipage, équipage qui permet d'améliorer les performances du sous-marin. Vous jouerez et affronterez des automates entrainés avec ML Agent ce qui les rend aussi intelligents que de vrais joueurs ce qui vous permettra de jouer quand vous le voulez sans avoir la contrainte d'attendre qu'un autre joueur ait aussi l'envie de jouer. Le jeu disposera aussi d'une boutique pour acheter des sous-marins et des revêtements pour rendre vos sous-marins uniques !</br>
-        Selon le succès du jeu, une version multijoueur compétitive sera ajoutée au jeu. Vous pourrez affronter de vrais joueurs et gagner le plus de points possibles pour augmenter votre classement avant la fin de la saison et obtenir les meilleures récompenses. Il y aura aussi la possibilité de créer un clan afin de réunir les meilleurs et s'entrainer pour combattre ensembre en compétition.</p>
-        <p>Ce jeu est développé en vibe coding avec Claude.</p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Steel Diver: Sub Wars (3DS)</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (ASP .Net, Unity avec ML Agent et tests unitaires)</li>
-          <li>SQL (SQLite)</li>
-          <li>NoSQL (MongoDB)</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2026</li>
-          <li>Unity 6</li>
-          <li>SQLite Database Browser</li>
-          <li>MongoDB Compass</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Version alpha</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
       <div class="project-card">
         <h3>Backrooms: Nightmare Restarting</h3>
         <p>Ce jeu nous fait tomber dans les backrooms en mélangeant ambiance backrooms et lieux réels pouvant laisser un mauvais souvenir (école, hôpital, ...).</p>
@@ -481,34 +429,6 @@
           Voir le projet
         </button>
       </div>
-    </div>
-      <dialog id="modal-projet-11" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Backrooms: Nightmare Restarting</h2>
-        <p>Jusqu'à 5 joueurs, vous traversez différents niveaux mélangeant ambiance backrooms et lieux réels pouvant laisser un mauvais souvenir comme une école, un hôpital et bien d'autres ! Vous devez trouver la sortie, résoudre des énigmes et fuir les monstres selon le niveau. Vous trouverez des items à récolter pour vous aider dans votre périple.</p>
-        <p>Ce jeu est développé en vibe coding avec Claude.</p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Escape the Backrooms (PC)</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>Godot avec tests unitaires</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Godot Engine</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
-    <div class="projects-grid">
       <div class="project-card">
         <h3>World Conqueror</h3>
         <p>Envie de conquérir l'univers ? Dans World Conqueror, on peut se balader de galaxie en galaxie, de planète en planète et acheter tous ce que vous voulez.</p>
@@ -517,38 +437,6 @@
           Voir le projet
         </button>
       </div>
-
-    <dialog id="modal-projet-12" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>World Conqueror</h2>
-        <p>Vous commencez sur une planète abandonnée avec tout à bâtir. En aménageant la planète, vous pourrez inviter des personnes à venir y habiter. Une fois avoir construit les objets nécessaires, vous pourrez explorer d'autres planètes, d'autres galaxies pour les acheter et recommencer le processus.
-        </p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Série de jeux Animal Crossing</li>
-          <li>Planete Crafter</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Unity) avec tests unitaires</li>
-          <li>SQL (SQLite)</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2022</li>
-          <li>Visual Studio Code</li>
-          <li>Unity</li>
-          <li>SQLite Database Browser</li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-          <li>Figma</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
       <div class="project-card">
         <h3>World Shooter</h3>
         <p>Vous avez aimé les jeux Luxor ? World Shooter repose sur le même principe à la différence que les niveaux vous font voyager à travers toute la planète.</p>
@@ -557,37 +445,6 @@
           Voir le projet
         </button>
       </div>
-    </div>
-
-      <dialog id="modal-projet-13" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>World Shooter</h2>
-        <p>Résolvez pleins de niveaux reprenant des décors qui vous font voyager à travers toute la planète. Pour résoudre un niveau, il faut détruire toutes les boules de couloirs avant qu'elles n'atteignent la fin du ou des chemins. Pour éliminer des boules, il faut faire succéder au minimum 3 boules de la même couleur.
-        </p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Série de jeux Luxor (PC)</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Unity)</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2022</li>
-          <li>Visual Studio Code</li>
-          <li>Unity</li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-          <li>Figma</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
-    <div class="projects-grid">
       <div class="project-card">
         <h3>Fight Royal</h3>
         <p>Un match, deux joueurs. Chaque joueur dispose de 8 personnages à positionner de façon stratégique pour attaquer l'ennemi et lui retirer toute sa vie.</p>
@@ -596,33 +453,6 @@
           Voir le projet
         </button>
       </div>
-
-    <dialog id="modal-projet-14" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Fight Royal</h2>
-        <p>Un match, deux joueurs. Chaque joueur dispose de 8 personnages à positionner de façon stratégique pour attaquer l'ennemi et lui retirer toute sa vie. Avec l'argent obtenue, vous pouvez améliorer le niveau de vos cartes et ainsi faire davantage de dégâts.</p>
-        <p>Ce jeu est développé en vibe coding avec Claude.</p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Clash Royale (mobile)</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>Godot avec tests unitaires</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Godot Engine</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
       <div class="project-card">
         <h3>Tactical Unit</h3>
         <p>Une équipe en attaque, l'autre en défense. L'équipe attaquante doit poser une bombe dans les endroits indiqués et la faire exploser. Le round s'arrête lorsque toutes les personnes d'une même équipe n'ont plus de vie, lorsque la bombe a explosé ou a été neutralisé. La partie s'arrête au bout de 10 rounds gagnés.</p>
@@ -632,38 +462,174 @@
         </button>
       </div>
     </div>
-
-    <dialog id="modal-projet-15" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Tactical Unit</h2>
-        <p>Une équipe en attaque, l'autre en défense. L'équipe attaquante doit poser une bombe dans les endroits indiqués et la faire exploser. Le round s'arrête lorsque toutes les personnes d'une même équipe n'ont plus de vie, lorsque la bombe a explosé ou a été neutralisé. La partie s'arrête au bout de 10 rounds gagnés. Vous avez à votre disposition plusieurs armes (lourdes, légères et mêlées) ainsi que des grenades. L'idée est de reproduire le jeu Black Squad en remplacent le multijouer par des automates intelligents entrainés avec ML Agent pour pouvoir continuer à jouer à un jeu similaire malgré son déclin.
-        </p>
-        <h3>Jeux d'inspiration</h3>
-        <ul>
-          <li>Black Squad (PC)</li>
-          <li>Counter Strike 2 (PC)</li>
-        </ul>
-        <h3>Technologies</h3>
-        <ul>
-          <li>.Net (Unity avec ML Agent)</li>
-          <li>SQL (SQLite)</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio 2022</li>
-          <li>Visual Studio Code</li>
-          <li>Unity</li>
-          <li>SQLite Database Browser</li>
-          <li>Github Desktop</li>
-          <li>Draw io</li>
-          <li>Figma</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
+    <dialog id="modal-projet-9" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Tactic Sub Wars</h2>
+      <p>À travers ce jeu, vous allez embarquer dans une équipe et piloter un sous-marin pour essayer de survivre et couler la flotte ennemie. Gagner des points vous fait augmenter de niveaux et permet de débloquer des nouveaux sous-marins (il y en a près de 300 !). Chaque victoire vous fait débloquer un membre d'équipage, équipage qui permet d'améliorer les performances du sous-marin. Vous jouerez et affronterez des automates entrainés avec ML Agent ce qui les rend aussi intelligents que de vrais joueurs ce qui vous permettra de jouer quand vous le voulez sans avoir la contrainte d'attendre qu'un autre joueur ait aussi l'envie de jouer. Le jeu disposera aussi d'une boutique pour acheter des sous-marins et des revêtements pour rendre vos sous-marins uniques !<br>
+        Selon le succès du jeu, une version multijoueur compétitive sera ajoutée au jeu. Vous pourrez affronter de vrais joueurs et gagner le plus de points possibles pour augmenter votre classement avant la fin de la saison et obtenir les meilleures récompenses. Il y aura aussi la possibilité de créer un clan afin de réunir les meilleurs et s'entrainer pour combattre ensembre en compétition.</p>
+      <p>Ce jeu est développé en vibe coding avec Claude.</p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Steel Diver: Sub Wars (3DS)</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (ASP .Net, Unity avec ML Agent et tests unitaires)</li>
+        <li>SQL (SQLite)</li>
+        <li>NoSQL (MongoDB)</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2026</li>
+        <li>Unity 6</li>
+        <li>SQLite Database Browser</li>
+        <li>MongoDB Compass</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Version alpha</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
     </dialog>
-
+    <dialog id="modal-projet-11" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Backrooms: Nightmare Restarting</h2>
+      <p>Jusqu'à 5 joueurs, vous traversez différents niveaux mélangeant ambiance backrooms et lieux réels pouvant laisser un mauvais souvenir comme une école, un hôpital et bien d'autres ! Vous devez trouver la sortie, résoudre des énigmes et fuir les monstres selon le niveau. Vous trouverez des items à récolter pour vous aider dans votre périple.</p>
+      <p>Ce jeu est développé en vibe coding avec Claude.</p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Escape the Backrooms (PC)</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>Godot avec tests unitaires</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Godot Engine</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-12" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>World Conqueror</h2>
+      <p>Vous commencez sur une planète abandonnée avec tout à bâtir. En aménageant la planète, vous pourrez inviter des personnes à venir y habiter. Une fois avoir construit les objets nécessaires, vous pourrez explorer d'autres planètes, d'autres galaxies pour les acheter et recommencer le processus.
+      </p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Série de jeux Animal Crossing</li>
+        <li>Planete Crafter</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Unity) avec tests unitaires</li>
+        <li>SQL (SQLite)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>Unity</li>
+        <li>SQLite Database Browser</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-13" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>World Shooter</h2>
+      <p>Résolvez pleins de niveaux reprenant des décors qui vous font voyager à travers toute la planète. Pour résoudre un niveau, il faut détruire toutes les boules de couloirs avant qu'elles n'atteignent la fin du ou des chemins. Pour éliminer des boules, il faut faire succéder au minimum 3 boules de la même couleur.
+      </p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Série de jeux Luxor (PC)</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Unity)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>Unity</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-14" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Fight Royal</h2>
+      <p>Un match, deux joueurs. Chaque joueur dispose de 8 personnages à positionner de façon stratégique pour attaquer l'ennemi et lui retirer toute sa vie. Avec l'argent obtenue, vous pouvez améliorer le niveau de vos cartes et ainsi faire davantage de dégâts.</p>
+      <p>Ce jeu est développé en vibe coding avec Claude.</p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Clash Royale (mobile)</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>Godot avec tests unitaires</li>
+        <li>Claude Code</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Godot Engine</li>
+        <li>Github Desktop</li>
+        <li>Claude IA</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
+    <dialog id="modal-projet-15" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Tactical Unit</h2>
+      <p>Une équipe en attaque, l'autre en défense. L'équipe attaquante doit poser une bombe dans les endroits indiqués et la faire exploser. Le round s'arrête lorsque toutes les personnes d'une même équipe n'ont plus de vie, lorsque la bombe a explosé ou a été neutralisé. La partie s'arrête au bout de 10 rounds gagnés. Vous avez à votre disposition plusieurs armes (lourdes, légères et mêlées) ainsi que des grenades. L'idée est de reproduire le jeu Black Squad en remplacent le multijouer par des automates intelligents entrainés avec ML Agent pour pouvoir continuer à jouer à un jeu similaire malgré son déclin.
+      </p>
+      <h3>Jeux d'inspiration</h3>
+      <ul>
+        <li>Black Squad (PC)</li>
+        <li>Counter Strike 2 (PC)</li>
+      </ul>
+      <h3>Technologies</h3>
+      <ul>
+        <li>.Net (Unity avec ML Agent)</li>
+        <li>SQL (SQLite)</li>
+      </ul>
+      <h3>Logiciels</h3>
+      <ul>
+        <li>Visual Studio 2022</li>
+        <li>Visual Studio Code</li>
+        <li>Unity</li>
+        <li>SQLite Database Browser</li>
+        <li>Github Desktop</li>
+        <li>Draw io</li>
+        <li>Figma</li>
+      </ul>
+      <h3>Statut</h3>
+      <p>Développement</p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
     <h3>En dehors du développement informatique</h3>
     <div class="projects-grid">
       <div class="project-card">
@@ -673,16 +639,6 @@
           Voir le projet
         </button>
       </div>
-
-      <dialog id="modal-projet-16" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Mapping</h2>
-        <p>Depuis quelques années, j'ai commencé à créer ma propre map pour le jeu Euro Truck Simulator 2. Le but: pouvoir faire des trajets de plusieurs milliers de kilomètres à l'échelle réelle à travers toute la diversité de paysage que regorge notre planète. Cependant, le mapping est extrêmement long et je ne peux pas y consacrer le temps nécessaire à sa réalisation, c'est pourquoi j'ai pensé à faire une IA pour effectuer ce travail de mapping (voir projet Générateur de map).
-        </p>
-        <h3>Gallerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
-
       <div class="project-card">
         <h3>Création musicale</h3>
         <p>Depuis maintenant plus de 2 ans, j'ai commencé à faire de la MAO (Musique Assistée par Ordinateur) afin de créer intégralement des musiques.</p>
@@ -690,15 +646,22 @@
           Voir le projet
         </button>
       </div>
-    </div> 
-
+    </div>
+    <dialog id="modal-projet-16" class="project-modal">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Mapping</h2>
+      <p>Depuis quelques années, j'ai commencé à créer ma propre map pour le jeu Euro Truck Simulator 2. Le but: pouvoir faire des trajets de plusieurs milliers de kilomètres à l'échelle réelle à travers toute la diversité de paysage que regorge notre planète. Cependant, le mapping est extrêmement long et je ne peux pas y consacrer le temps nécessaire à sa réalisation, c'est pourquoi j'ai pensé à faire une IA pour effectuer ce travail de mapping (voir projet Générateur de map).
+      </p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
+    </dialog>
     <dialog id="modal-projet-17" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Création musicale</h2>
-        <p>Depuis maintenant plus de 2 ans, j'ai commencé à faire de la MAO (Musique Assistée par Ordinateur) afin de créer intégralement des musiques. Pour créer les effets, j'utilise l'application Vital et pour concevoir la musique, j'utilise Reaper.
-        </p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2>Création musicale</h2>
+      <p>Depuis maintenant plus de 2 ans, j'ai commencé à faire de la MAO (Musique Assistée par Ordinateur) afin de créer intégralement des musiques. Pour créer les effets, j'utilise l'application Vital et pour concevoir la musique, j'utilise Reaper.
+      </p>
+      <h3>Galerie photos</h3>
+      <p>À venir.</p>
     </dialog>
   </section>
 
@@ -709,77 +672,75 @@
       <div class="timeline-item">
         <h3>Préparateur de commandes</h3>
         <p>Veepee (intérim avec Adecco Onsite Veepee) Saint-Vulbas / mi novembre 2025 - mi décembre 2025</p>
-        <p><ul>
+        <ul>
           <li>Réception de la marchandise fournisseur</li>
           <li>Vérification de conformité (visuel, état du produit, dimensions, quantité)</li>
           <li>Regroupement puis envoie des produits selon le service qui va traiter les commandes clients</li>
           <li>Manipulation de marchandise parfois fragile et/ou lourde</li>
-        </ul></br>
-
-        En tant que développeur, cette expérience me permet à nouveau d'enrichir mon regard côté utilisateur, de connaitre les envies des utilisateurs réguliers (personnes en CDI) ce qui va améliorer ma réflexion lors de développement sur des projets avec des clients similaires.</p>
+        </ul>
+        <p>En tant que développeur, cette expérience me permet à nouveau d'enrichir mon regard côté utilisateur, de connaitre les envies des utilisateurs réguliers (personnes en CDI) ce qui va améliorer ma réflexion lors de développement sur des projets avec des clients similaires.</p>
       </div>
 
       <div class="timeline-item">
         <h3>Préparateur de commandes</h3>
         <p>GXO (intérim avec Crit) Saint-Vulbas / juillet 2025 - octobre 2025</p>
-        <p><ul>
+        <ul>
           <li>Mise en palette des commandes client</li>
           <li>Pesée, filmage étiquetage des commandes terminées</li>
           <li>Emballage pour les petites commandes</li>
           <li>Regroupement sur palette des cartons selon leur destination</li>
           <li>Manipulation de produits médicaux (fragiles)</li>
-        </ul></br>
-
-          En tant que développeur, cette expérience m'a permis d'enrichir mon regard sur ce type d'application sur le plan utilisateur ce qui va améliorer ma réflexion pour les développements sur des projets pour des clients similaires.</p>
+        </ul>
+        <p>En tant que développeur, cette expérience m'a permis d'enrichir mon regard sur ce type d'application sur le plan utilisateur ce qui va améliorer ma réflexion pour les développements sur des projets pour des clients similaires.</p>
       </div>
 
       <div class="timeline-item">
         <h3>Développeur mobile en alternance</h3>
         <p>Gimel Lavergne Beynost / septembre 2023 - septembre 2024</p>
-        <p>Développement en <strong>Xamarin</strong> de 2 fonctionnalités (réception et retour fournisseur) pour une nouvelle application. Pour ce faire, j'ai dû établir un cahier des charges avec maquette, puis avec l'accord des chefs de projet et chefs d'équipe, j'ai effectué le développement.</br></br>
-          <ul>
-            <li>partie réception: le magasinier saisie les commandes fournisseur qu'il veut traiter, scanne les articles et entre les quantités pour chaque article. Si besoin, l'utilisateur peut déclarer des litiges (articles en trop, manquants, endommagés). Une fois le traitement des articles terminé, la réception est envoyée dans l'ERP pour être créée.</li>
-            <li>partie retour fournisseur: l'utilisateur crée un retour fournisseur à partir des litiges déclarés dans la partie réception. Une fois finie, le retour est créé dans l'ERP.</li>
-          </ul></br>
-          Logiciels utilisés:
-          <ul>
-            <li>Visual Studio 2022</li>
-            <li>Visual Studio Code</li>
-            <li>Git Extensions</li>
-            <li>Figma</li>
-            <li>Draw io</li>
-          </ul></p>
+        <p>Développement en <strong>Xamarin</strong> de 2 fonctionnalités (réception et retour fournisseur) pour une nouvelle application. Pour ce faire, j'ai dû établir un cahier des charges avec maquette, puis avec l'accord des chefs de projet et chefs d'équipe, j'ai effectué le développement.</p>
+        <ul>
+          <li>partie réception: le magasinier saisie les commandes fournisseur qu'il veut traiter, scanne les articles et entre les quantités pour chaque article. Si besoin, l'utilisateur peut déclarer des litiges (articles en trop, manquants, endommagés). Une fois le traitement des articles terminé, la réception est envoyée dans l'ERP pour être créée.</li>
+          <li>partie retour fournisseur: l'utilisateur crée un retour fournisseur à partir des litiges déclarés dans la partie réception. Une fois finie, le retour est créé dans l'ERP.</li>
+        </ul>
+        <p>Logiciels utilisés:</p>
+        <ul>
+          <li>Visual Studio 2022</li>
+          <li>Visual Studio Code</li>
+          <li>Git Extensions</li>
+          <li>Figma</li>
+          <li>Draw io</li>
+        </ul>
       </div>
 
       <div class="timeline-item">
         <h3>Préparateur de commandes</h3>
         <p>MR Logistique (intérim avec Triangle) Saint-Vulbas / août 2023</p>
-        <p><ul>
+        <ul>
           <li>Préparation des commandes</li>
           <li>Mise en palette des commandes terminées</li>
-        </ul></p>
+        </ul>
       </div>
 
       <div class="timeline-item">
         <h3>Développeur mobile en stage</h3>
         <p>Gimel Lavergne Beynost / mai 2023 - juillet 2023</p>
-        <p>Développement en <strong>Xamarin</strong> d'une fonctionnalité pour une application déjà existante. L'application permet à l'utilisateur de gérer ses rendez-vous. Ma mission a été de permettre à l'utilisateur de pouvoir ajouter un rendez-vous des articles qu'il emporte dans son véhicule, et de les facturer sur place au client s'il en fait usage.</br></br>
-          Logiciels utilisés:
+        <p>Développement en <strong>Xamarin</strong> d'une fonctionnalité pour une application déjà existante. L'application permet à l'utilisateur de gérer ses rendez-vous. Ma mission a été de permettre à l'utilisateur de pouvoir ajouter un rendez-vous des articles qu'il emporte dans son véhicule, et de les facturer sur place au client s'il en fait usage.</p>
+        <p>Logiciels utilisés:</p>
         <ul>
           <li>Visual Studio 2022</li>
           <li>Visual Studio Code</li>
           <li>Git Extensions</li>
-        </ul></p>
+        </ul>
       </div>
 
       <div class="timeline-item">
         <h3>Manutentionnaire</h3>
         <p>MR Logistique (intérim avec Triangle) Saint-Vulbas / juillet 2022 - août 2022</p>
-        <p><ul>
+        <ul>
           <li>Inventaire en équipe et en autonomie</li>
           <li>Mise en palette des cartons</li>
           <li>Filmage de palettes terminées</li>
-        </ul></p>
+        </ul>
       </div>
     </div>
   </section>
@@ -799,6 +760,7 @@
         <p>Lycée de la Plaine de l'Ain Ambérieu en Bugey / 2021</p>
         <p>Baccalauréat général avec comme spécialités: Maths, NSI (Numérique et Sciences Informatiques) et SI (Sciences de l'Ingénieur).</p>
       </div>
+    </div>
   </section>
 
   <section id="contact" class="contact">
@@ -812,35 +774,35 @@
   </footer>
 
   <script>
-    document.querySelectorAll('.project-btn').forEach(button => {
+      document.querySelectorAll('.project-btn').forEach(button => {
+          button.addEventListener('click', () => {
+              const modalId = button.dataset.modal;
+              document.getElementById(modalId).showModal();
+          });
+      });
+  
+      document.querySelectorAll('.close-modal').forEach(button => {
         button.addEventListener('click', () => {
-            const modalId = button.dataset.modal;
-            document.getElementById(modalId).showModal();
+            button.closest('dialog').close();
         });
-    });
-
-    document.querySelectorAll('.close-modal').forEach(button => {
-      button.addEventListener('click', () => {
-          button.closest('dialog').close();
       });
-    });
-
-    document.querySelectorAll('dialog').forEach(dialog => {
-      dialog.addEventListener('click', (e) => {
-          const rect = dialog.getBoundingClientRect();
-
-          const clickedInDialog =
-              rect.top <= e.clientY &&
-              e.clientY <= rect.top + rect.height &&
-              rect.left <= e.clientX &&
-              e.clientX <= rect.left + rect.width;
-
-          if (!clickedInDialog) {
-              dialog.close();
-          }
+  
+      document.querySelectorAll('dialog').forEach(dialog => {
+        dialog.addEventListener('click', (e) => {
+            const rect = dialog.getBoundingClientRect();
+  
+            const clickedInDialog =
+                rect.top <= e.clientY &&
+                e.clientY <= rect.top + rect.height &&
+                rect.left <= e.clientX &&
+                e.clientX <= rect.left + rect.width;
+  
+            if (!clickedInDialog) {
+                dialog.close();
+            }
+        });
       });
-    });
-</script>
+  </script>
 
 </body>
 </html>
