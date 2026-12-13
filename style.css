@@ -166,6 +166,20 @@ nav a:hover {
     }
 }
 
+/* Captures d'écran PC : cadre d'écran avec fine bordure sombre */
+.project-images-ecran img {
+    border: 6px solid #1a1a1a;
+    border-top-width: 14px;
+    border-radius: 10px;
+    box-shadow: 0 0 0 1px #3a3a3a, 0 12px 28px rgba(0, 0, 0, 0.4);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-images-ecran img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 1px #5a5a5a, 0 18px 36px rgba(0, 0, 0, 0.5);
+}
+
 .project-btn {
     margin-top: auto;
     padding: 10px 20px;
