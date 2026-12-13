@@ -176,8 +176,7 @@
         <button class="project-btn" data-modal="modal-projet-10">
           Voir le projet
         </button>
-      </div>
-    </div>   
+      </div> 
 
     <dialog id="modal-projet-10" class="project-modal">
         <button class="close-modal">&times;</button>
@@ -208,6 +207,49 @@
         <img src="photos/CaSentLeSoufre/menu_principal.png" alt="Menu principal">
         <img src="photos/CaSentLeSoufre/partie.png" alt="Scène de jeu">
         <img src="photos/CaSentLeSoufre/liste_pouvoirs.png" alt="Liste des pouvoirs">
+      </div>
+    </dialog>
+
+      <div class="project-card">
+        <h3>Splatia</h3>
+        <p>Prendre des photos depuis son smartphone d'un objet, d'une pièce, d'un lieu, et de transformer ces photos en un modèle 3D visible depuis une application PC, ce sera possible grâce à Splatia utilisant la méthode du Gaussian-Splatting.</p>
+        <p>Technologies: Node.js, Electron, Three.js, React Native, Python, SQLite, tests unitaires</p>
+        <button class="project-btn" data-modal="modal-projet-2">
+          Voir le projet
+        </button>
+      </div>
+    </div>
+    <dialog id="modal-projet-2" class="project-modal">
+        <button class="close-modal">&times;</button>
+        <h2>Splatia</h2>
+        <p>En troisième année de BUT informatique, j'ai pris connaissance de la méthode du Gaussian-Splatting, une méthode qui permet de générer un modèle 3D à partir de photos. Actuellement pour lancer la génération, il faut mettre les photos dans un dossier sur son ordinateur et lancer la commande dans un terminal avec le chemin d'accès des photos ce qui n'est pas très familier pour le grand public. De plus, il est de plus en plus naturel de prendre des photos directement depuis son smartphone sans pour autant les ajouter sur son ordinateur. C'est pourquoi je veux mettre au point une solution accessible à tous pour pouvoir utiliser cette méthode. Le projet se divise en 3 grandes parties. La première est une application mobile Splatia mobile (android / IOS) où l'utilisateur va pouvoir créer ses projets et y ajouter toutes les photos prises avec son smartphone. La deuxième partie est un serveur Splatia Cloud qui va s'occuper de générer le modèle 3D une fois qu'il a reçu les informations du projet avec les photos depuis Splatia mobile. Enfin, lorsque la génération est terminée, le résultat pourra être visible à l'aide d'une application PC Splatia Studio. Splatia mobile et studio sont disponible en français et en anglais (paramétré automatiquement selon la langue de l'appareil).</p>
+        <p>Cette application est développée en vibe coding avec Claude.</p>
+        <h3>Technologies</h3>
+        <ul>
+          <li>TypeScript: Node.js, React Native, Electron, Three.js avec des tests unitaires</li>
+          <li>Python</li>
+          <li>SQL (SQLite)</li>
+          <li>Claude Code</li>
+        </ul>
+        <h3>Logiciels</h3>
+        <ul>
+          <li>Visual Studio Code</li>
+          <li>Github Desktop</li>
+          <li>Claude IA</li>
+        </ul>
+        <h3>Statut</h3>
+        <p><a href="https://github.com/Makushimu14/Splatia">Version 1.0.0</a> disponible gratuitement dans la section Releases</p>
+        <h3>Galerie photos</h3>
+        <div class="project-images project-images-smartphone">
+          <img src="photos/Splatia/mobile-reglages.jpg" alt="Splatia mobile - Réglages" loading="lazy">
+          <img src="photos/Splatia/mobile-liste_projets.jpg" alt="Splatia mobile - Liste des projets" loading="lazy">
+          <img src="photos/Splatia/mobile-details_projet.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
+          <img src="photos/Splatia/mobile-details_projet2.jpg" alt="Splatia mobile - Détails d'un projet" loading="lazy">
+        </div>
+        <div class="project-images">
+          <img src="photos/Splatia/studio-reglages.png" alt="Splatia studio - Réglages">
+          <img src="photos/Splatia/studio-liste_projets.png" alt="Splatia studio - Liste des projets">
+          <img src="photos/Splatia/studio-modele_3D.png" alt="Splatia studio - Visualisation d'un modèle 3D">
       </div>
     </dialog>
 
@@ -251,41 +293,7 @@
         <h3>Galerie photos</h3>
         <p>À venir.</p>
     </dialog>
-
-      <div class="project-card">
-        <h3>Splatia</h3>
-        <p>Prendre des photos depuis son smartphone d'un objet, d'une pièce, d'un lieu, et de transformer ces photos en un modèle 3D visible depuis une application PC, ce sera possible grâce à Splatia utilisant la méthode du Gaussian-Splatting.</p>
-        <p>Technologies: Electron, Three.js, React Native, Python, SQLite</p>
-        <button class="project-btn" data-modal="modal-projet-2">
-          Voir le projet
-        </button>
-      </div>
     </div>
-
-    <dialog id="modal-projet-2" class="project-modal">
-        <button class="close-modal">&times;</button>
-        <h2>Splatia</h2>
-        <p>En troisième année de BUT informatique, j'ai pris connaissance de la méthode du Gaussian-Splatting, une méthode qui permet de générer un modèle 3D à partir de photos. Actuellement pour lancer la génération, il faut mettre les photos dans un dossier sur son ordinateur et lancer la commande dans un terminal avec le chemin d'accès des photos ce qui n'est pas très familier pour le grand public. De plus, il est de plus en plus naturel de prendre des photos directement depuis son smartphone sans pour autant les ajouter sur son ordinateur. C'est pourquoi je veux mettre au point une solution accessible à tous pour pouvoir utiliser cette méthode. Le projet se divise en 3 grandes parties. La première est une application mobile Splatia mobile (android / IOS) où l'utilisateur va pouvoir créer ses projets et y ajouter toutes les photos prises avec son smartphone. La deuxième partie est un serveur Splatia Cloud qui va s'occuper de générer le modèle 3D une fois qu'il a reçu les informations du projet avec les photos depuis Splatia mobile. Enfin, lorsque la génération est terminée, le résultat pourra être visible à l'aide d'une application PC Splatia Studio.</p>
-        <p>Cette application est développée en vibe coding avec Claude.</p>
-        <h3>Technologies</h3>
-        <ul>
-          <li>TypeScript: React Native, Electron, Three.js</li>
-          <li>Python</li>
-          <li>SQL (SQLite)</li>
-          <li>Claude Code</li>
-        </ul>
-        <h3>Logiciels</h3>
-        <ul>
-          <li>Visual Studio Code</li>
-          <li>SQLite Database Browser</li>
-          <li>Github Desktop</li>
-          <li>Claude IA</li>
-        </ul>
-        <h3>Statut</h3>
-        <p>Développement de l'application mobile</p>
-        <h3>Galerie photos</h3>
-        <p>À venir.</p>
-    </dialog>
 
     <div class="projects-grid">
       <div class="project-card">
